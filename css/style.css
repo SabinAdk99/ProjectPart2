@@ -1,0 +1,193 @@
+/* =======================================================
+   Advanced Web Programming – HTML & CSS Part 2
+   Student: Sabin
+   Theme: Golden / Light Brown + dark-wood3 background
+   ======================================================= */
+
+/* Q1: Reset all margins */
+* {
+  margin: 0;
+}
+
+/* Q2: Make HTML5 semantic elements block-level for old browsers */
+header, nav, main, section, article, aside, footer, figure, figcaption {
+  display: block;
+}
+
+/* Q3: Body styling */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #f4e1b3; /* light golden text */
+  background-image: url("../assets/images/dark-wood3.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+}
+
+/* Q4: Container styling */
+.container {
+  width: 950px;
+  margin: 5px auto; /* 5px top/bottom, centered horizontally */
+  background-color: rgba(60, 40, 20, 0.9);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  border-radius: 8px;
+}
+
+/* Q5: Content class */
+.content {
+  line-height: 1.4em;
+  padding: 10px;
+}
+
+/* Q6: Header, nav, footer share same style */
+header, nav, footer {
+  background-color: #5c3c14; /* dark brown */
+  color: #f8e7c0;
+  padding: 10px;
+}
+
+/* Q7: nav ul reset */
+nav ul {
+  margin: 0;
+  padding: 5px;
+  list-style-type: none;
+  text-align: center;
+}
+
+/* Q8: nav li horizontal */
+nav li {
+  display: inline-block;
+  margin-right: 40px;
+  text-transform: uppercase;
+}
+
+/* Q9: Pseudo-classes for nav links */
+nav a:link {
+  color: #f4e1b3;
+  text-decoration: none;
+}
+
+nav a:visited {
+  color: #e8c974;
+}
+
+nav a:hover {
+  color: #ffffff;
+  background-color: #8b5e24;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+nav a:active {
+  color: #000;
+  background-color: #ffd65b;
+}
+
+/* Q10: All <a> elements default */
+a {
+  color: #ffd65b;
+  text-decoration: none;
+}
+
+/* Q11: Headings h1, h2, h3 */
+h1, h2, h3 {
+  margin: 10px;
+  text-transform: uppercase;
+  color: #ffda8a;
+}
+
+/* Q12: img-centre class */
+.img-centre {
+  display: block;
+  margin: 5px auto;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+/* Q13: audio & video centering */
+audio, video {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+
+/* Q14: Table styling */
+table {
+  width: 800px;
+  margin: 10px auto;
+  border-collapse: collapse;
+  background-color: #3a2a14;
+  color: #f7e3b4;
+}
+
+/* Q15: th and td */
+th, td {
+  border: 1px solid #c9a44f;
+  padding: 2px 5px;
+  background-color: rgba(245, 221, 167, 0.1);
+}
+
+/* Q16: th and tfoot td */
+th, tfoot td {
+  text-transform: uppercase;
+  background-color: #7a5523;
+  color: #fff4d0;
+}
+
+/* Q17: dt element */
+dt {
+  font-weight: bold;
+}
+
+/* Q18: footer element */
+footer {
+  font-size: 80%;
+  text-align: center;
+  padding: 1px 0;
+}
+
+/* Q19: iframe styling */
+iframe {
+  display: block;
+  margin: 10px auto;
+  border: 2px solid #c9a44f;
+  border-radius: 5px;
+}
+
+/* Q20: fieldset styling */
+fieldset {
+  width: 500px;
+  margin: 20px auto;
+  border: 2px solid #c9a44f;
+  background-color: rgba(92, 60, 20, 0.5);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+/* Q21: legend styling */
+legend {
+  font-style: italic;
+  color: #3a2a14;
+  background-color: #ffda8a;
+  margin: 0 10px;
+  padding: 0 5px;
+  border-radius: 10px;
+}
+
+/* Q22: input type=submit */
+input[type="submit"] {
+  border: 1px solid #c9a44f;
+  padding: 5px;
+  background-color: #8b5e24;
+  color: #fff4d0;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+/* Q23: input type=submit hover */
+input[type="submit"]:hover {
+  background-color: #ffd65b;
+  color: #3a2a14;
+  cursor: pointer;
+}
